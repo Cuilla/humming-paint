@@ -1,0 +1,11 @@
+T:\Repo\humming-paint\target\debug\build\arrayvec/e76873ddb813a240\out\arrayvec-e76873ddb813a240.d: C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\lib.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec_impl.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\array_string.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\char.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\errors.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\utils.rs
+
+T:\Repo\humming-paint\target\debug\build\arrayvec/e76873ddb813a240\out\libarrayvec-e76873ddb813a240.rmeta: C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\lib.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec_impl.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\array_string.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\char.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\errors.rs C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\utils.rs
+
+C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\lib.rs:
+C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec_impl.rs:
+C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\arrayvec.rs:
+C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\array_string.rs:
+C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\char.rs:
+C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\errors.rs:
+C:\Users\Ars\ X\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arrayvec-0.7.9\src\utils.rs:
