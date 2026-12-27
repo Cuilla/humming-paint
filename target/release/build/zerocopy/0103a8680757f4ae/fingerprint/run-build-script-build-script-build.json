@@ -1,1 +1,0 @@
-{"rustc":7049042624395041251,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[14978791715907537109,"build_script_build",false,16686404643556312489]],"local":[{"RerunIfChanged":{"output":"release\\build\\zerocopy/0103a8680757f4ae\\run\\stdout","paths":["build.rs","Cargo.toml"]}}],"rustflags":[],"config":0,"compile_kind":0}
